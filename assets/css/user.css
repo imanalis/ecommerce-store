@@ -1,0 +1,211 @@
+/* === BASE STYLES === */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #F5F5F5;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+
+/* === NAVBAR === */
+.user-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: white; /* or semi-transparent if needed */
+  transition: background 0.3s ease;
+  border-bottom: 1px solid #ddd;
+}
+
+.navbar-nav .nav-link {
+  color: black !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+/* .navbar-nav .nav-link:hover {
+  color: #B76E79 !important;
+} */
+
+.navbar-brand {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  color: black !important; /* <-- This makes the brand text black */
+}
+
+
+
+/* === Hero Video Wrapper === */
+.hero-video-wrapper {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.hero-video-wrapper video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* === Overlay Content on Hero === */
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* Subtle dark overlay */
+  z-index: 1;
+}
+
+/* === Hero Text === */
+.hero-overlay h1 {
+  font-size: 3.5rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.hero-overlay p {
+  font-size: 1.2rem;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+
+
+/* === BUTTONS === */
+.btn-rose {
+  background-color: bisque;
+  color: white;
+  border: none;
+}
+
+.btn-rose:hover {
+  background-color: black;
+}
+
+/* === PRODUCT CARDS === */
+.product-card {
+  background: white;
+  border: none;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.product-card .card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.product-card .card-text {
+  font-size: 0.95rem;
+  color: #777;
+}
+.product-img {
+  height: 220px;
+  object-fit: contain;
+  border-radius: 6px;
+  background-color: #fff; /* Optional: adds padding look */
+  padding: 10px;
+}
+
+
+
+/* === FOOTER === */
+footer {
+  background-color: #000000;
+  color: white;
+  font-size: 0.95rem;
+}
+
+footer a {
+  color: #B76E79;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+/* === RESPONSIVE FIXES === */
+@media (max-width: 768px) {
+  .navbar-brand {
+    position: static;
+    transform: none;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+
+  .contact-section {
+    background-color: #f8f9fa;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.08);
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .btn-rose {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+
+  .btn-rose:hover {
+    background-color: black;
+    color: white;
+  }
+
+  .form-label {
+    font-weight: 500;
+    color: #333;
+  }
+
+  .form-control:focus {
+    border-color: #B76E79;
+    box-shadow: 0 0 0 0.2rem rgba(183, 110, 121, 0.25);
+  }
+
+
+  
+  .empty-cart-box {
+    background: #ffffff;
+    padding: 60px 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.05);
+    text-align: center;
+  }
+
+  .page-wrapper {
+    min-height: 80vh; /* ensures footer pushes to bottom if content is short */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+.shade-swatch {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-left: 5px;
+    border: 1px solid #ccc;
+  }
